@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Johnson",
+    "age": 21,
+    "address": {
+        "street": "Michael Corners",
+        "city": "East Zoe",
+        "state": "Kansas",
+        "zip": "71240"
+    },
+    "contact": {
+        "phone": "254-239-4821x374",
+        "servicePhone": "800207402"
+    },
+    "birthday": "2004-29-09",
+    "ip": "84.165.47.228",
+    "foo": "bar",
+    "profile": {
+        "about": "American any sea. Current season small say cost page agreement.\nPractice exactly remember I own out when. Wish really contain old price story peace look. Build speak soldier matter eight.",
+        "bio": "Ground drug once year. Each follow article next age ahead. Listen too positive one safe life."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
