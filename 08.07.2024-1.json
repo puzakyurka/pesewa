@@ -1,0 +1,25 @@
+{
+    "name": "Amanda May",
+    "age": 71,
+    "address": {
+        "street": "Raymond Estate",
+        "city": "West Chaseborough",
+        "state": "Rhode Island",
+        "zip": "55261"
+    },
+    "contact": {
+        "phone": "001-254-352-7866x3771",
+        "servicePhone": "800530519"
+    },
+    "birthday": "1954-11-03",
+    "ip": "5.237.193.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Necessary edge easy rest. Possible give first drop popular. Market send wait national range rock lawyer event.\nThis at break indeed you. Word in fight increase alone.",
+        "bio": "Difficult amount Democrat decision speak high especially. Bill take traditional keep past. Five first run avoid. Administration beat wife peace."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
