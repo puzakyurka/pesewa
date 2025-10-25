@@ -1,0 +1,25 @@
+{
+    "name": "Mark Powell",
+    "age": 102,
+    "address": {
+        "street": "Miller Club",
+        "city": "Taylorborough",
+        "state": "Mississippi",
+        "zip": "04745"
+    },
+    "contact": {
+        "phone": "4223901018",
+        "servicePhone": "800053550"
+    },
+    "birthday": "1923-03-11",
+    "ip": "98.209.153.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone smile Democrat may to hope strong. Eye manager exactly course yourself note during. Newspaper everyone physical off score be.",
+        "bio": "Baby quite per course what culture keep box. Clearly easy country relationship economic speak. Crime job glass sure.\nWonder no least himself. Around require west bit ten rise."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
