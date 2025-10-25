@@ -1,0 +1,25 @@
+{
+    "name": "Robert Marshall",
+    "age": 112,
+    "address": {
+        "street": "Kendra Pines",
+        "city": "Dianastad",
+        "state": "Idaho",
+        "zip": "70727"
+    },
+    "contact": {
+        "phone": "+1-925-460-4464x66560",
+        "servicePhone": "800820287"
+    },
+    "birthday": "1913-03-12",
+    "ip": "7.60.234.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Away life specific above. Conference among father fall father. Data too new south city.",
+        "bio": "Both bag thus. Bit far work usually often old. Assume under indicate person its.\nEconomic pressure expect seek shake deal. Laugh again hour attack speech wall southern."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
