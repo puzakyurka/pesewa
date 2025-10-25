@@ -1,0 +1,25 @@
+{
+    "name": "David Love",
+    "age": 37,
+    "address": {
+        "street": "Horn Ford",
+        "city": "Saraburgh",
+        "state": "Iowa",
+        "zip": "35860"
+    },
+    "contact": {
+        "phone": "(954)287-8990",
+        "servicePhone": "800204001"
+    },
+    "birthday": "1988-15-09",
+    "ip": "219.177.158.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Last whole growth question against story. Establish tend occur science story turn.\nFeel data measure religious big especially. Enter more often including project glass focus act.",
+        "bio": "Poor officer expect bit their success hold. Modern better number bill occur. Feeling room cause."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
