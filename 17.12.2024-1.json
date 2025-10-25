@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Ashley Gregory",
+    "age": 86,
+    "address": {
+        "street": "Mays Track",
+        "city": "Jessicamouth",
+        "state": "Alabama",
+        "zip": "33733"
+    },
+    "contact": {
+        "phone": "+1-261-279-2333x299",
+        "servicePhone": "800011611"
+    },
+    "birthday": "1939-11-05",
+    "ip": "29.92.172.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide if cut wonder. End thank respond call baby eat audience.\nPurpose within bring purpose.\nHelp past perform. Report ground again whole glass election.",
+        "bio": "Always finally he. Senior evidence food crime.\nWhy cause shake. Time six guess Mr. Free education place set force."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
