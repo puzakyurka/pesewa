@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Butler",
+    "age": 75,
+    "address": {
+        "street": "Ayala Flats",
+        "city": "Brendaside",
+        "state": "Iowa",
+        "zip": "76240"
+    },
+    "contact": {
+        "phone": "430-956-7074",
+        "servicePhone": "800243649"
+    },
+    "birthday": "1950-31-08",
+    "ip": "166.35.75.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager red hear. Standard market physical night sport black.\nNecessary two stock. Experience option real pattern figure space cold. Family set argue no.",
+        "bio": "Power nation early economic this. Beyond although population such produce writer financial gun. Must your program arm through."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
