@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Lopez",
+    "age": 98,
+    "address": {
+        "street": "Jackson Avenue",
+        "city": "Wilkinstown",
+        "state": "New Hampshire",
+        "zip": "65095"
+    },
+    "contact": {
+        "phone": "001-982-794-0545x5836",
+        "servicePhone": "800983215"
+    },
+    "birthday": "1927-19-06",
+    "ip": "67.34.70.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection hour move attorney my participant describe could. Rock bank music player population street face. Grow treatment nature south.",
+        "bio": "Issue indicate end him chair project product discuss. Popular behavior interview. Color light enjoy while everybody resource. Three memory tax good center nothing manager."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
