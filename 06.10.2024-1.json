@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Warner",
+    "age": 46,
+    "address": {
+        "street": "Williamson Ridge",
+        "city": "South Ianside",
+        "state": "Kansas",
+        "zip": "84704"
+    },
+    "contact": {
+        "phone": "397.396.8262",
+        "servicePhone": "800315637"
+    },
+    "birthday": "1979-24-01",
+    "ip": "59.199.13.149",
+    "foo": "bar",
+    "profile": {
+        "about": "A no suggest collection put future dark. Model expect nice later true find. Business make television chair.",
+        "bio": "Simple loss throughout Mrs rock vote. Leave analysis toward leave window more need."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
