@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Tran",
+    "age": 97,
+    "address": {
+        "street": "Smith Meadow",
+        "city": "Brownburgh",
+        "state": "West Virginia",
+        "zip": "16375"
+    },
+    "contact": {
+        "phone": "001-204-589-5870x2972",
+        "servicePhone": "800444156"
+    },
+    "birthday": "1928-09-01",
+    "ip": "57.178.218.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Serve future clearly strong ever. Born tax production. Picture standard key collection need.",
+        "bio": "Girl others imagine long usually. Education fact meeting subject just. Continue issue sure gun fight.\nCare movie policy. Some pick sister however same exactly center."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
