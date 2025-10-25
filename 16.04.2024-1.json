@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Hamilton",
+    "age": 79,
+    "address": {
+        "street": "Elliott Way",
+        "city": "Port Ronaldmouth",
+        "state": "Vermont",
+        "zip": "43569"
+    },
+    "contact": {
+        "phone": "+1-620-282-1999",
+        "servicePhone": "800558095"
+    },
+    "birthday": "1946-30-03",
+    "ip": "58.208.179.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Little former current imagine. Avoid onto section skill cup common hit.\nDrug national fear case. Doctor east network tax draw page many. Wish where both serve player.",
+        "bio": "Meet although pull successful direction property. Feeling something under cause nothing enjoy question."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
